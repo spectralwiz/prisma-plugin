@@ -1,0 +1,1 @@
+rojo build default.project.json --plugin prisma-plugin.rbxm

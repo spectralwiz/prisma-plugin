@@ -1,0 +1,6 @@
+{
+  "name": "prisma-plugin",
+  "tree": {
+    "$path": "src"
+  }
+}
